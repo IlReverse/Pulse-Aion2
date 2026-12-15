@@ -5,6 +5,10 @@
   <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/IlReverse/Pulse-Aion2?style=for-the-badge&amp;label=Release&amp;color=76baff&amp;labelColor=20344b"></a>
 </p>
 
+# Pulse for AION 2 — DPS Meter, Combat Overlay & Loot Tracker
+
+[Visit the Pulse website](https://ilreverse.github.io/Pulse-Aion2/) · Windows x64 · English & German
+
 **How did your last pull go?** Pulse shows your party’s DPS and the boss’s remaining HP while you play AION 2. After the fight, review the timeline, expand each player’s skill breakdown, and compare runs.
 
 [Installation](#installation) · [Combat report](#combat-report) · [Compare runs](#compare-runs) · [Dungeons](#dungeons) · [All releases](https://github.com/IlReverse/Pulse-Aion2/releases)
@@ -38,7 +42,7 @@ Choose an Expedition, Sanctuary, or Transcendence stage to see the required gear
 | Feature | What you can track |
 | --- | --- |
 | **Boss loot** | See icons for gold items and items identified as tradable, plus an estimated Kinah value when market prices are available. |
-| **Luck** | Review gathered materials and see how often crafting combos triggered. |
+| **Luck** | Compare gathering results and crafting combos, including manastones, with expected rates. |
 | **Checklist** | Check Odyle Energy, remaining runs, and daily and weekly tasks across your characters. |
 | **Events** | See what’s coming up and how much time you have left. |
 
@@ -60,7 +64,7 @@ Pulse checks for updates at startup, after each completed run, and every four ho
 <details>
 <summary><strong>Where is my data stored?</strong></summary>
 
-Pulse analyzes game traffic locally and saves settings, character profiles, and combat history on your PC. It contacts external services for online features such as market prices and updates.
+Pulse analyzes game traffic locally and saves settings, character profiles, and combat history on your PC. It contacts external services for online features such as market prices and updates. You can also send profiles, gear and skills to Stammtisch Hub after confirming the selection in Settings.
 
 </details>
 

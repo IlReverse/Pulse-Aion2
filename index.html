@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse for AION 2 | DPS Meter, Combat Overlay &amp; Loot Tracker</title>
+<meta name="description" content="Track party DPS and boss HP in AION 2 with Pulse for Windows. Compare dungeon runs, review damage by skill and check boss loot, Odyle and daily tasks.">
+<link rel="canonical" href="https://ilreverse.github.io/Pulse-Aion2/">
+<link rel="icon" href="images/mark.svg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ilreverse.github.io/Pulse-Aion2/">
+<meta property="og:title" content="Pulse for AION 2 — Live DPS meter and combat reports">
+<meta property="og:description" content="Follow every pull, compare runs and track boss loot on Windows.">
+<meta property="og:image" content="https://ilreverse.github.io/Pulse-Aion2/images/report.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}html{background:#090e16;color:#f1f6ff;font:16px/1.6 "Segoe UI",sans-serif}body,h1,h2,p,figure{margin:0}body{background:radial-gradient(ellipse 75% 570px at 50% 245px,#142d44,transparent)}a{color:#70e8da;text-underline-offset:4px}nav,main,footer{width:min(1120px,92%);margin:auto}nav,.brand,footer,.actions,.switch{display:flex;align-items:center;gap:24px}nav{height:74px;border-bottom:1px solid #ffffff18}nav a,.actions a{text-decoration:none;color:inherit;font-weight:600}nav a:hover,.switch button:hover{color:#75eed9}.brand{gap:10px;font-weight:900;letter-spacing:3px;margin-right:auto}.hero{text-align:center;padding:72px 0 42px;position:relative;isolation:isolate}.wave{position:absolute;width:100%;height:230px;left:0;top:44px;z-index:-1;overflow:hidden}.wave svg{width:100%;height:100%;stroke:#42f1d7;fill:none;stroke-width:2;filter:drop-shadow(0 0 8px #14dcbf)}.label{color:#64ead7;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}h1{font-size:clamp(42px,6.6vw,82px);letter-spacing:-.055em;line-height:1.04;margin:16px 0 20px}h1 span{display:block;color:#89bcff;font-weight:600;font-size:.67em;margin-top:8px}.hero p{max-width:595px;margin:auto;font-size:19px;color:#c3d2e6}.actions,.switch{justify-content:center;flex-wrap:wrap}.actions{margin:27px 0 12px;gap:12px}.actions a{padding:12px 21px;border-radius:9px;background:#1a293b;border:1px solid #33475e}.actions .primary{background:#65ebd7;color:#071b21;border-color:#65ebd7}.actions a:hover{filter:brightness(1.13)}small,figcaption,footer{color:#9eafc6;font-size:14px}.switch{gap:4px;margin:0 auto 15px}.switch button{font:600 15px "Segoe UI",sans-serif;background:transparent;color:#aabed8;border:0;border-bottom:2px solid transparent;padding:12px 20px;cursor:pointer}.switch [aria-pressed=true]{color:#65ebd7;border-color:currentColor}figure img{display:block;width:100%;border:1px solid #34475f;border-radius:14px;box-shadow:0 12px 60px #0005}figcaption{text-align:center;margin:15px auto}section{margin:70px 0}h2{font-size:clamp(28px,4vw,40px);line-height:1.2;letter-spacing:-1px;margin:12px 0 22px}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.cols article{border-top:1px solid #30445c}h3{font-size:20px;margin:18px 0 8px}article p,li,details p,#install p{color:#b4c6de}li{padding:5px}li::marker{color:#65ebd7;font-weight:bold}#install{background:#111c2a;border:1px solid #253951;padding:clamp(20px,4vw,44px);border-radius:16px}ol{padding-left:22px}details{border-top:1px solid #ffffff20;padding:16px 0}summary{cursor:pointer;font-weight:600}details p{padding:12px 0 0}footer{justify-content:space-between;border-top:1px solid #ffffff20;padding:25px 0 40px}
+@media(max-width:940px){.wave{display:none}}@media(max-width:700px){.cols{grid-template-columns:1fr;gap:18px}.hero{padding:44px 0 25px}.hero p{font-size:16px}.switch button{padding:10px 7px;font-size:13px}nav{gap:14px;font-size:14px}.actions{flex-direction:column}.actions a{width:100%}section{margin:46px 0}footer{display:block}}
+</style>
+</head>
+<body>
+<nav><a class="brand" href="./"><img src="images/mark.svg" width="32" height="32" alt="">PULSE</a><a href="#install">Install</a><a href="https://github.com/IlReverse/Pulse-Aion2">GitHub ↗</a></nav>
+<main>
+<header class="hero">
+<div class="wave" aria-hidden="true"><svg viewBox="0 0 1120 230"><path d="M0 130h50l16-18 18 42 21-105 27 142 16-61h61 M911 130h61l16-61 27 142 21-105 18 42 16-18h50"/></svg></div>
+<div class="label">Windows x64 · English &amp; German</div>
+<h1>Pulse for AION 2<span>Live DPS meter &amp; overlay</span></h1>
+<p>Watch party damage and boss HP as you fight. After each pull, see where damage dropped and which skills made the difference.</p>
+<div class="actions"><a class="primary" href="https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe">↓ Download for Windows</a><a href="#install">Installation guide</a></div>
+<small>Requires Npcap · Unsigned installer · <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest">Release notes</a></small>
+</header>
+<div id="previews">
+<figure><a href="images/report.png"><img src="images/report.png" alt="DPS timeline, boss HP and skill breakdown for a five-player fight"></a><figcaption>Combat report · At 0:43 a player dies. Follow the DPS lines to see how quickly the party recovered.</figcaption></figure>
+<figure><a href="images/runs.png"><img src="images/runs.png" alt="Six Draupnir Hard runs sorted in the damage history"></a><figcaption>Run history · Compare clear times, party DPS, personal DPS and pulls across six Draupnir runs.</figcaption></figure>
+<figure><a href="images/dungeons.png"><img src="images/dungeons.png" alt="Expedition selection and required gear scores in Pulse"></a><figcaption>Dungeon stats · Select a difficulty and boss to compare your Accuracy and Critical Hit with available targets.</figcaption></figure>
+</div>
+<script>
+const previews=document.getElementById('previews'), panels=[...previews.querySelectorAll('figure')],menu=document.createElement('div');
+menu.className='switch';previews.prepend(menu);
+function show(index){panels.forEach((panel,i)=>{panel.hidden=i!==index;menu.children[i].setAttribute('aria-pressed',String(i===index))})}
+panels.forEach((panel,i)=>{const b=document.createElement('button');b.textContent=panel.querySelector('figcaption').textContent.split(' · ')[0];b.onclick=()=>show(i);menu.append(b)});show(0);
+</script>
+<div style="text-align:center"><small>Sample data · Select a screenshot to view it full size.</small></div>
+<section><div class="label">Between runs</div><h2>Plan your next dungeon run</h2>
+<div class="cols"><article><h3>Boss loot tracker</h3><p>Review gold and tradeable drops by run. See estimated Kinah values when matching Hadala market listings are available.</p></article>
+<article><h3>Roster checklist</h3><p>Check daily and weekly tasks across characters. Set your Odyle cost per run to see how many entries you can afford.</p></article>
+<article><h3>Gathering &amp; crafting</h3><p>Compare your gathering results and crafting combos with expected rates. Track manastone activations separately from failed upgrades.</p></article></div></section>
+<section id="install"><div class="label">Getting started</div><h2>Install Pulse on Windows</h2>
+<ol><li>Install <a href="https://npcap.com/#download">Npcap</a> for live capture.</li><li>Download the <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe">latest Pulse installer</a>. Windows SmartScreen may show a warning because the installer is unsigned.</li><li>Launch Pulse and AION 2. Check the connection on Home, then choose your language and overlay hotkey in Settings.</li></ol></section>
+<section><h2>Frequently asked questions</h2>
+<details><summary>How does the damage meter calculate DPS?</summary><p>Pulse uses combat time to calculate DPS. Run duration also includes breaks between pulls, so the two timers can differ.</p></details>
+<details><summary>Where does Pulse store my data?</summary><p>Pulse analyzes game traffic locally. Your profiles, settings and combat history stay on your PC. Online features contact services for character lookups, prices and updates. Optional Stammtisch Hub uploads send the selected profile, gear and skills after confirmation.</p></details>
+<details><summary>How do I update Pulse?</summary><p>Pulse checks at startup, after completed runs and every four hours. When it finds an update, it installs it and restarts. You can also check in Settings.</p></details></section>
+</main><footer><span>Pulse is an independent community project. Follow your game provider’s rules.</span><a href="https://github.com/IlReverse/Pulse-Aion2/issues">Report an issue ↗</a></footer>
+</body></html>
