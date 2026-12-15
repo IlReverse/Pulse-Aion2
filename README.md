@@ -11,7 +11,7 @@
 
 **How did your last pull go?** Pulse shows your party’s DPS and the boss’s remaining HP while you play AION 2. After the fight, review the timeline, expand each player’s skill breakdown, and compare runs.
 
-[Installation](#installation) · [Combat report](#combat-report) · [Compare runs](#compare-runs) · [Dungeons](#dungeons) · [All releases](https://github.com/IlReverse/Pulse-Aion2/releases)
+[Installation](#installation) · [Luck](#luck) · [Combat report](#combat-report) · [Compare runs](#compare-runs) · [Dungeons](#dungeons) · [All releases](https://github.com/IlReverse/Pulse-Aion2/releases)
 
 ## Combat report
 
@@ -45,6 +45,22 @@ Choose an Expedition, Sanctuary, or Transcendence stage to see the required gear
 | **Luck** | Compare gathering results and crafting combos, including manastones, with expected rates. |
 | **Checklist** | Check Odyle Energy, remaining runs, and daily and weekly tasks across your characters. |
 | **Events** | See what’s coming up and how much time you have left. |
+
+## Luck
+
+**[Try the interactive Luck demo →](https://ilreverse.github.io/Pulse-Aion2/#luck)**
+
+Pulse scores gathering, crafting and boss loot separately for each character. **50 / 99** means your results match expectations. The score describes past results and cannot predict your next drop.
+
+| Example activity | Observed | Expected | Score |
+| --- | ---: | ---: | --- |
+| Gathering · blue or better | 5 in 100 | 3.18 | 🟢 74 · Lucky |
+| Manastone crafting · combo activations | 4 in 20 | 4 | ⚪ 50 · Average |
+| Boss loot · one material at 3.6% | 1 in 10 openings | 0.36 | 🟢 71 · Lucky |
+
+- **Gathering** compares blue and gold finds against a combined 3.18% reference rate.
+- **Crafting** uses each recipe’s combo chance. An activated combo counts even if the upgrade fails. Successful high-grade gear upgrades earn extra credit.
+- **Boss loot** weighs rare drops by their odds, including bound gear. A triple opening counts three times. Unknown opening counts are excluded from the overall score. Market value is separate.
 
 ## Installation
 
