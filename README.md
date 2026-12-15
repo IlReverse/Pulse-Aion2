@@ -1,65 +1,67 @@
-![Pulse für AION 2 – Live DPS, Bosskämpfe und Loot](images/pulse.svg)
+![Pulse for AION 2 – Live DPS, boss fights and loot](images/pulse.svg)
 
 <p align="center">
-  <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe"><img alt="Pulse für Windows x64 herunterladen" src="https://img.shields.io/badge/Windows_x64-Installer_herunterladen-51e2c2?style=for-the-badge&amp;labelColor=20344b"></a>
-  <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest"><img alt="Aktuelle Version" src="https://img.shields.io/github/v/release/IlReverse/Pulse-Aion2?style=for-the-badge&amp;label=Release&amp;color=76baff&amp;labelColor=20344b"></a>
+  <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe"><img alt="Download Pulse for Windows x64" src="https://img.shields.io/badge/Windows_x64-Download_installer-51e2c2?style=for-the-badge&amp;labelColor=20344b"></a>
+  <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/IlReverse/Pulse-Aion2?style=for-the-badge&amp;label=Release&amp;color=76baff&amp;labelColor=20344b"></a>
 </p>
 
-**Wie lief der letzte Pull?** Pulse zeigt dir im Spiel, wie viel Schaden deine Gruppe macht und wie viel Leben der Boss noch hat. Nach dem Kampf kannst du den Verlauf durchgehen, einzelne Skills aufklappen und deine Runs vergleichen.
+**How did your last pull go?** Pulse shows your party’s DPS and the boss’s remaining HP while you play AION 2. After the fight, review the timeline, expand each player’s skill breakdown, and compare runs.
 
-[Installation](#installation) · [Kampfbericht](#kampfbericht) · [Run-Vergleich](#run-vergleich) · [Dungeons](#dungeons) · [Alle Versionen](https://github.com/IlReverse/Pulse-Aion2/releases)
+[Installation](#installation) · [Combat report](#combat-report) · [Compare runs](#compare-runs) · [Dungeons](#dungeons) · [All releases](https://github.com/IlReverse/Pulse-Aion2/releases)
 
-## Kampfbericht
+## Combat report
 
-In diesem Beispiel fällt der Gruppenschaden bei **0:43** fast auf null. Die Kurve der Boss-HP flacht ab, kurz darauf markiert die Raute einen Todesfall. Über die Legende kannst du einzelne Spieler ein- und ausblenden.
+At **0:43**, party DPS drops almost to zero and the boss’s HP curve flattens. A diamond marks a player death shortly afterward. Click a name in the chart legend to show or hide that player’s damage.
 
-![Kampf gegen Transcendent Bakarma mit Boss-HP, DPS-Verlauf und den Werten der fünf Gruppenmitglieder](images/report.png)
+![Transcendent Bakarma fight showing boss HP, DPS over time and stats for five party members](images/report.png)
 
-*Die Screenshots zeigen die Pulse-Oberfläche mit erfundenen Charakteren und Beispieldaten.*
+*These screenshots show Pulse with fictional characters and sample data.*
 
-## Run-Vergleich
+## Compare runs
 
-**Charakter → Aktivität → Dungeon → Run**. Wähle zum Beispiel Draupnir auf Hard und klicke auf die Dauer, um den schnellsten Run zu finden. Öffne den Run für die einzelnen Bosse und ihre Pulls.
+**Character → Activity → Dungeon → Run**
 
-![Sechs Draupnir-Runs mit Schwierigkeit, Dauer, Gruppen-DPS, eigenen DPS, Pulls und Kills](images/runs.png)
+Choose Draupnir on Hard and click **Duration** to find your fastest run. Open it to see each boss and every pull.
 
-Die Dauer enthält Pausen zwischen den Pulls. Für die DPS zählt nur die Kampfzeit.
+![Six Draupnir runs with difficulty, duration, group DPS, personal DPS, pulls and kills](images/runs.png)
+
+Run duration includes breaks between pulls. Pulse uses only time in combat to calculate DPS.
 
 ## Dungeons
 
-Wähle eine Expedition, Sanctuary oder Transcendence-Stufe. Die Karten zeigen den benötigten Gear Score. In den Bossdetails kannst du deine Genauigkeit und kritischen Treffer mit den verfügbaren Richtwerten vergleichen.
+Choose an Expedition, Sanctuary, or Transcendence stage to see the required gear score. Open a boss to compare your Accuracy and Critical Hit ratings with available targets.
 
-![Expeditionen nach Gear Score mit den Motiven von Krao Cave bis Citadel of the Fallen Daeva](images/dungeons.png)
+![Expeditions sorted by required gear score, from Krao Cave to Citadel of the Fallen Daeva](images/dungeons.png)
 
-### Zwischen den Runs
+### Between runs
 
-| Bereich | Was du nachsehen kannst |
+| Feature | What you can track |
 | --- | --- |
-| **Bossloot** | Goldene und als handelbar erkannte Gegenstände mit Icons. Bei vorhandenen Marktpreisen siehst du den geschätzten Kinah-Wert. |
-| **Glück** | Welche Materialien du gesammelt hast und wie oft beim Craften eine Combo ausgelöst wurde. |
-| **Checkliste** | Odyle-Energie, verbleibende Runs und tägliche sowie wöchentliche Aufgaben deiner Charaktere. |
-| **Events** | Welche Events als Nächstes beginnen und wie lange du noch Zeit hast. |
+| **Boss loot** | See icons for gold items and items identified as tradable, plus an estimated Kinah value when market prices are available. |
+| **Luck** | Review gathered materials and see how often crafting combos triggered. |
+| **Checklist** | Check Odyle Energy, remaining runs, and daily and weekly tasks across your characters. |
+| **Events** | See what’s coming up and how much time you have left. |
 
 ## Installation
 
-1. Installiere [Npcap](https://npcap.com/#download) für die Live-Erfassung.
-2. Lade den [Windows-Installer für Pulse (x64)](https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe) herunter und starte ihn. Du brauchst nur die Setup-Datei.
-3. Öffne Pulse und AION 2. Auf der Startseite siehst du, ob Pulse das Spiel erkannt hat. Unter **Settings** kannst du auf Deutsch umstellen.
+1. Install [Npcap](https://npcap.com/#download) for live capture.
+2. Download and run the [Pulse installer for Windows x64](https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe). You only need the setup file.
+3. Launch Pulse and AION 2. Check **Home** for the connection status. You can switch between English and German in **Settings**.
 
-> Der Installer ist unsigniert. Windows SmartScreen kann deshalb eine Warnung anzeigen.
+> The installer is unsigned, so Windows SmartScreen may display a warning.
 
 <details>
-<summary><strong>Wie funktionieren Updates?</strong></summary>
+<summary><strong>How do updates work?</strong></summary>
 
-Die installierte App prüft beim Start, nach einem abgeschlossenen Run und alle vier Stunden auf neue Versionen. Bei einem Update installiert Pulse die neue Version und startet automatisch neu. Unter **Settings → Updates** kannst du die Prüfung selbst anstoßen.
+Pulse checks for updates at startup, after each completed run, and every four hours. When an update is available, Pulse installs it and restarts automatically. You can also check manually under **Settings → Updates**.
 
 </details>
 
 <details>
-<summary><strong>Wo liegen meine Daten?</strong></summary>
+<summary><strong>Where is my data stored?</strong></summary>
 
-Pulse wertet Spielverkehr lokal aus und speichert Einstellungen, Charakterprofile und Kampfverläufe auf deinem PC. Für Online-Funktionen wie Marktpreise und Updates ruft Pulse externe Dienste ab.
+Pulse analyzes game traffic locally and saves settings, character profiles, and combat history on your PC. It contacts external services for online features such as market prices and updates.
 
 </details>
 
-Pulse ist ein unabhängiges Community-Projekt. Bitte beachte die Spielregeln deines Anbieters.
+Pulse is an independent community project. Please follow your game provider’s rules.
