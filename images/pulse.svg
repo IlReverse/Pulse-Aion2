@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="210" viewBox="0 0 1140 210">
+<defs>
+<linearGradient id="bg"><stop stop-color="#0b101c"/><stop offset="1" stop-color="#16283e"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#619afe" stop-opacity="0"/><stop offset=".55" stop-color="#72bfff"/><stop offset="1" stop-color="#49ffdb"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#77aaf1" opacity=".12"/></pattern>
+</defs>
+<rect width="1140" height="210" rx="18" fill="url(#bg)"/>
+<rect x="480" width="650" height="210" fill="url(#grid)"/>
+<g fill="none" stroke="url(#wave)" stroke-linejoin="round">
+<path stroke-width="2" opacity=".35" d="M430 156L520 137 560 151 620 120 678 148 755 109 795 146 887 113 926 151 959 125 999 158 1095 97"/>
+<path stroke-width="4" d="M430 121H601L633 101 661 121H725L754 82 788 173 827 33 859 131 888 94 914 121H984L1007 106 1030 121H1100"/>
+</g>
+<circle cx="1100" cy="121" r="6" fill="#49ffdb"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="50" y="52" font-weight="bold" font-size="16" letter-spacing="5" fill="#62e7d2">AION 2</text>
+<text x="45" y="133" font-size="82" font-weight="900" letter-spacing="5" fill="#f3f8ff">PULSE</text>
+<text x="50" y="174" font-size="21" fill="#aec8e4">Live DPS  ·  Bosskämpfe  ·  Loot</text>
+</g></svg>
