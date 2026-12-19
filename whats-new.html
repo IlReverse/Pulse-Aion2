@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What’s new in Pulse 0.1.50 | AION 2 field boss timers and maps</title>
+<meta name="description" content="Find field boss spawn locations, search for artwork and set respawn alerts in Pulse 0.1.50 for AION 2.">
+<link rel="canonical" href="https://ilreverse.github.io/Pulse-Aion2/whats-new.html">
+<link rel="icon" href="images/mark.svg">
+<meta property="og:image" content="https://ilreverse.github.io/Pulse-Aion2/images/field-bosses.png">
+<style>
+*{box-sizing:border-box}html{background:#090e16;color:#f1f6ff;font:16px/1.6 "Segoe UI",sans-serif}body,h1,h2,p,figure{margin:0}body{background:radial-gradient(ellipse 75% 570px at 50% 245px,#142d44,transparent)}a{color:#70e8da;text-underline-offset:4px}nav,main,footer{width:min(1120px,92%);margin:auto}nav,.brand,footer,.actions,.switch{display:flex;align-items:center;gap:24px}nav{height:74px;border-bottom:1px solid #ffffff18}nav a,.actions a{text-decoration:none;color:inherit;font-weight:600}nav a:hover,.switch button:hover{color:#75eed9}.brand{gap:10px;font-weight:900;letter-spacing:3px;margin-right:auto}.hero{text-align:center;padding:72px 0 42px;position:relative;isolation:isolate}.wave{position:absolute;width:100%;height:230px;left:0;top:44px;z-index:-1;overflow:hidden}.wave svg{width:100%;height:100%;stroke:#42f1d7;fill:none;stroke-width:2;filter:drop-shadow(0 0 8px #14dcbf)}.label{color:#64ead7;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}h1{font-size:clamp(42px,6.6vw,82px);letter-spacing:-.055em;line-height:1.04;margin:16px 0 20px}h1 span{display:block;color:#89bcff;font-weight:600;font-size:.67em;margin-top:8px}.hero p{max-width:595px;margin:auto;font-size:19px;color:#c3d2e6}.actions,.switch{justify-content:center;flex-wrap:wrap}.actions{margin:27px 0 12px;gap:12px}.actions a{padding:12px 21px;border-radius:9px;background:#1a293b;border:1px solid #33475e}.actions .primary{background:#65ebd7;color:#071b21;border-color:#65ebd7}.actions a:hover{filter:brightness(1.13)}small,figcaption,footer{color:#9eafc6;font-size:14px}.switch{gap:4px;margin:0 auto 15px}.switch button{font:600 15px "Segoe UI",sans-serif;background:transparent;color:#aabed8;border:0;border-bottom:2px solid transparent;padding:12px 20px;cursor:pointer}.switch [aria-pressed=true]{color:#65ebd7;border-color:currentColor}figure img{display:block;width:100%;border:1px solid #34475f;border-radius:14px;box-shadow:0 12px 60px #0005}figcaption{text-align:center;margin:15px auto}section{margin:70px 0}h2{font-size:clamp(28px,4vw,40px);line-height:1.2;letter-spacing:-1px;margin:12px 0 22px}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.cols article{border-top:1px solid #30445c}h3{font-size:20px;margin:18px 0 8px}article p,li,details p,#install p{color:#b4c6de}li{padding:5px}li::marker{color:#65ebd7;font-weight:bold}#install{background:#111c2a;border:1px solid #253951;padding:clamp(20px,4vw,44px);border-radius:16px}ol{padding-left:22px}details{border-top:1px solid #ffffff20;padding:16px 0}summary{cursor:pointer;font-weight:600}details p{padding:12px 0 0}footer{justify-content:space-between;border-top:1px solid #ffffff20;padding:25px 0 40px}
+@media(max-width:940px){.wave{display:none}}@media(max-width:700px){.cols{grid-template-columns:1fr;gap:18px}.hero{padding:44px 0 25px}.hero p{font-size:16px}.switch button{padding:10px 7px;font-size:13px}nav{gap:14px;font-size:14px}.actions{flex-direction:column}.actions a{width:100%}section{margin:46px 0}footer{display:block}}
+
+#luck{scroll-margin-top:24px}.luckgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+.luckgrid article{background:#111c2a;border:1px solid #27374c;border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.luckgrid h3{margin:0 0 14px}.luckgrid output{display:flex;align-items:center;gap:10px;font-weight:600;font-variant-numeric:tabular-nums}
+.luckgrid strong{font-size:36px}.luckgrid small{color:#9eafc6;font-size:15px}.luckgrid label{display:block;margin-top:auto;padding-top:16px;border-top:1px solid #ffffff20}
+.luckgrid input{width:100%;margin:12px 0;accent-color:#65ebd7;cursor:pointer}.luckgrid b{float:right;color:#65ebd7}
+#luck p{color:#b6c7dc;line-height:1.55}#luck button{background:transparent;color:#89bcff;border:0;padding:14px 0;cursor:pointer;font:inherit}
+nav{flex-wrap:wrap;height:auto;min-height:74px;padding:12px 0;row-gap:10px}
+.release-link{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#d9ecff;border-radius:20px;padding:5px 15px;background:#10293d;border:1px solid #335571;font-size:14px}
+.release-link b{color:#65ebd7}.release-link:hover{border-color:#65ebd7}
+@media(max-width:520px){nav{column-gap:11px;font-size:13px}.brand{gap:4px;letter-spacing:1px}nav a:last-child{display:none}.release-link{font-size:12px;gap:7px}}
+
+.hero{padding:54px 0 34px}.hero h1{font-size:clamp(38px,6vw,68px)}
+#timers{max-width:820px;margin:60px auto}#timers p{margin:12px 0;color:#c3d2e6}
+strong{color:#fff}.release{border-top:1px solid #30445c;padding:18px 0;display:grid;grid-template-columns:80px 1fr;gap:12px}
+footer{flex-wrap:wrap}
+</style></head>
+<body><nav><a class="brand" href="./"><img src="images/mark.svg" width="32" height="32" alt="">PULSE</a><a href="./">Home</a><a href="./#install">Install</a><a href="https://github.com/IlReverse/Pulse-Aion2/releases">All releases ↗</a></nav>
+<main><header class="hero"><div class="label">What’s new · Pulse 0.1.50</div>
+<h1>Find your next field boss</h1>
+<p>Looking for a specific painting? Filter the loot, check the next respawn and open the boss’s location without leaving Pulse.</p>
+<div class="actions"><a class="primary" href="https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe">↓ Download for Windows</a><a href="#timers">How timers work</a></div>
+<small>Windows x64 · Unsigned installer · Already using Pulse? Check for updates in Settings.</small></header>
+<figure><a href="images/field-bosses.png"><img src="images/field-bosses.png" alt="Hadala field boss list with respawn timers, report ages, drops and alert controls" width="1250" height="820" style="height:auto"></a><figcaption>Field bosses · Select a boss to see its spawn point or open its drop list. This Hadala snapshot shows sample countdowns.</figcaption></figure>
+<section class="cols" aria-label="Using Field bosses">
+<article><h2>Find a drop</h2><p>Open <strong>Field bosses</strong> and choose a region or All. Pick Unique artwork or Heroic artwork, or search for an item by name. Click the drop icons to see every listed reward. Save a filter to reuse it.</p></article>
+<article><h2>Locate a boss</h2><p>Click the boss name or location button to open the spawn map. Drag to move, scroll to zoom and select Center to return to the marker. The pin shows the spawn location. A timer tells you when to check it.</p></article>
+<article><h2>Set an alert</h2><p>On your active server, select the alert checkbox and choose a warning time from 1 to 30 minutes. Use the star to add the boss to your favorites. Enable the separate timer window in Settings to keep it on screen.</p></article>
+</section>
+<section id="timers"><div class="label">Reading the board</div><h2>How fresh is a countdown?</h2>
+<p>The countdown changes every second. <strong>Last read</strong> shows the age of the observation behind it. A timer marked <strong>3m · Q</strong> came from a community report three minutes ago.</p>
+<p><strong>Q</strong> means <a href="https://questlog.gg/aion-2/en-nc/field-bosses">Questlog</a>. Pulse checks public server reports about once a minute while timers are in use. You can leave Questlog closed. Coverage depends on players sharing map readings on that server.</p>
+<p><strong>Local</strong> means Pulse read your game map. If a timer is missing or has expired, open the relevant region’s field boss list in AION 2. Pulse uses the newer report. An expired countdown alone does not confirm that the boss is alive.</p>
+<p>Automatic server selection now handles characters whose saved roster ID differs from their game server, including Hadala characters previously shown on Munin.</p>
+<h2>Previous updates</h2>
+<div class="release"><a href="https://github.com/IlReverse/Pulse-Aion2/releases/tag/v0.1.49">0.1.49</a><span>Field bosses automatically sort by remaining respawn time.</span></div>
+<div class="release"><a href="https://github.com/IlReverse/Pulse-Aion2/releases/tag/v0.1.48">0.1.48</a><span>Custom action bars, optional startup with AION 2, local EU market prices and Lower Abyss keys.</span></div>
+</section></main>
+<footer><a href="./">← Back to Pulse</a><a href="https://github.com/IlReverse/Pulse-Aion2/releases/tag/v0.1.50">GitHub release ↗</a></footer>
+</body></html>

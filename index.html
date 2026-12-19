@@ -23,20 +23,25 @@
 .luckgrid strong{font-size:36px}.luckgrid small{color:#9eafc6;font-size:15px}.luckgrid label{display:block;margin-top:auto;padding-top:16px;border-top:1px solid #ffffff20}
 .luckgrid input{width:100%;margin:12px 0;accent-color:#65ebd7;cursor:pointer}.luckgrid b{float:right;color:#65ebd7}
 #luck p{color:#b6c7dc;line-height:1.55}#luck button{background:transparent;color:#89bcff;border:0;padding:14px 0;cursor:pointer;font:inherit}
+nav{flex-wrap:wrap;height:auto;min-height:74px;padding:12px 0;row-gap:10px}
+.release-link{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#d9ecff;border-radius:20px;padding:5px 15px;background:#10293d;border:1px solid #335571;font-size:14px}
+.release-link b{color:#65ebd7}.release-link:hover{border-color:#65ebd7}
+@media(max-width:520px){nav{column-gap:11px;font-size:13px}.brand{gap:4px;letter-spacing:1px}nav a:last-child{display:none}.release-link{font-size:12px;gap:7px}}
 </style>
 </head>
 <body>
-<nav><a class="brand" href="./"><img src="images/mark.svg" width="32" height="32" alt="">PULSE</a><a href="#luck">Luck</a><a href="#install">Install</a><a href="https://github.com/IlReverse/Pulse-Aion2">GitHub ↗</a></nav>
+<nav><a class="brand" href="./"><img src="images/mark.svg" width="32" height="32" alt="">PULSE</a><a href="whats-new.html">What’s new</a><a href="#luck">Luck</a><a href="#install">Install</a><a href="https://github.com/IlReverse/Pulse-Aion2">GitHub ↗</a></nav>
 <main>
 <header class="hero">
 <div class="wave" aria-hidden="true"><svg viewBox="0 0 1120 230"><path d="M0 130h50l16-18 18 42 21-105 27 142 16-61h61 M911 130h61l16-61 27 142 21-105 18 42 16-18h50"/></svg></div>
-<div class="label">Windows x64 · English &amp; German</div>
+<a class="release-link" href="whats-new.html"><b>0.1.50</b> Field boss maps and timers →</a>
 <h1>Pulse for AION 2<span>Live DPS meter &amp; overlay</span></h1>
-<p>Watch party damage and boss HP as you fight. After each pull, see where damage dropped and which skills made the difference.</p>
+<p>Track party damage and boss HP during fights. Review each pull, then find your next field boss by respawn time, location or loot.</p>
 <div class="actions"><a class="primary" href="https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe">↓ Download for Windows</a><a href="#install">Installation guide</a></div>
-<small>Requires Npcap · Unsigned installer · <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest">Release notes</a></small>
+<small>Windows x64 · English &amp; German · Requires Npcap · Unsigned installer · <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest">Release notes</a></small>
 </header>
 <div id="previews">
+<figure><a href="images/field-bosses.png"><img src="images/field-bosses.png" alt="Hadala field boss list with respawn timers, report ages, drops and alert controls" width="1250" height="820" style="height:auto"></a><figcaption>Field bosses · Select a boss to see its spawn point or open its drop list. This Hadala snapshot shows sample countdowns.</figcaption></figure>
 <figure><a href="images/report.png"><img src="images/report.png" alt="DPS timeline, boss HP and skill breakdown for a five-player fight"></a><figcaption>Combat report · At 0:43 a player dies. Follow the DPS lines to see how quickly the party recovered.</figcaption></figure>
 <figure><a href="images/runs.png"><img src="images/runs.png" alt="Six Draupnir Hard runs sorted in the damage history"></a><figcaption>Run history · Compare clear times, party DPS, personal DPS and pulls across six Draupnir runs.</figcaption></figure>
 <figure><a href="images/dungeons.png"><img src="images/dungeons.png" alt="Expedition selection and required gear scores in Pulse"></a><figcaption>Dungeon stats · Select a difficulty and boss to compare your Accuracy and Critical Hit with available targets.</figcaption></figure>
@@ -103,8 +108,9 @@ document.getElementById('luck-reset').onclick=()=>luckCards.forEach(card=>{
 <section id="install"><div class="label">Getting started</div><h2>Install Pulse on Windows</h2>
 <ol><li>Install <a href="https://npcap.com/#download">Npcap</a> for live capture.</li><li>Download the <a href="https://github.com/IlReverse/Pulse-Aion2/releases/latest/download/PulseAion2-win-x64-Setup.exe">latest Pulse installer</a>. Windows SmartScreen may show a warning because the installer is unsigned.</li><li>Launch Pulse and AION 2. Check the connection on Home, then choose your language and overlay hotkey in Settings.</li></ol></section>
 <section><h2>Frequently asked questions</h2>
+<details><summary>Do I need to run Questlog for field boss timers?</summary><p>No. Pulse checks <a href="https://questlog.gg/aion-2/en-nc/field-bosses">Questlog’s public reports</a> for your server about once a minute while timers are in use. The newest local or community report wins. Check Last read for its age. <a href="whats-new.html#timers">How to refresh a timer</a></p></details>
 <details><summary>How does the damage meter calculate DPS?</summary><p>Pulse uses combat time to calculate DPS. Run duration also includes breaks between pulls, so the two timers can differ.</p></details>
-<details><summary>Where does Pulse store my data?</summary><p>Pulse analyzes game traffic locally. Your profiles, settings and combat history stay on your PC. Online features contact services for character lookups, prices and updates. Optional Stammtisch Hub uploads send the selected profile, gear and skills after confirmation.</p></details>
-<details><summary>How do I update Pulse?</summary><p>Pulse checks at startup, after completed runs and every four hours. When it finds an update, it installs it and restarts. You can also check in Settings.</p></details></section>
+<details><summary>Where does Pulse store my data?</summary><p>Pulse analyzes game traffic locally. Your profiles, settings and combat history stay on your PC. Online features contact services for character lookups, prices, server-specific boss timers, map images and updates. Optional Stammtisch Hub uploads send the selected profile, gear and skills after confirmation.</p></details>
+<details><summary>How do I update Pulse?</summary><p>With automatic updates enabled, Pulse checks at startup, after completed runs and every four hours. When it finds an update, it installs it and restarts. You can also check in Settings.</p></details></section>
 </main><footer><span>Pulse is an independent community project. Follow your game provider’s rules.</span><a href="https://github.com/IlReverse/Pulse-Aion2/issues">Report an issue ↗</a></footer>
 </body></html>
