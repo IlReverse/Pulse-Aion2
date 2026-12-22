@@ -7,7 +7,7 @@
 
 # Pulse for AION 2 — DPS Meter, Combat Overlay & Loot Tracker
 
-[Visit the Pulse website](https://ilreverse.github.io/Pulse-Aion2/) · [What’s new in 0.1.66](https://ilreverse.github.io/Pulse-Aion2/whats-new.html) · Windows x64 · English & German
+[Visit the Pulse website](https://ilreverse.github.io/Pulse-Aion2/) · [What’s new in 0.1.67](https://ilreverse.github.io/Pulse-Aion2/whats-new.html) · Windows x64 · English & German
 
 **How did your last pull go?** Pulse shows your party’s DPS and the boss’s remaining HP while you play AION 2. After the fight, review the timeline, expand each player’s skill breakdown, and compare runs.
 
